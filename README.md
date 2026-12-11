@@ -11,16 +11,16 @@ Associate Professor and Ph.D. supervisor at the Faculty of Computing, Harbin Ins
 
 ## About
 
-丁小欧，哈尔滨工业大学计算学部副教授、博士生导师。研究方向包括大数据治理、数据质量管理、面向机器学习的高质量数据构建，以及工业物联网时序数据治理与分析。
+丁小欧，哈尔滨工业大学计算学部副教授、博士生导师，入选黑龙江省青年科技人才托举工程。研究方向包括大数据治理、数据质量管理、面向 AI 的高质量数据构建（AI-Ready Data），以及面向时序基础模型的数据管理。
 
-Xiaoou Ding is an Associate Professor and Ph.D. supervisor at the Faculty of Computing, Harbin Institute of Technology. Her research covers big data governance, data quality management, high-quality data construction for machine learning, and industrial IoT time-series data governance and analytics.
+Xiaoou Ding is an Associate Professor and Ph.D. supervisor at the Faculty of Computing, Harbin Institute of Technology. She was selected for the Heilongjiang Young Science and Technology Talent Program. Her research covers big data governance, data quality management, AI-ready data, and data management for time series foundation models.
 
 ## Research
 
 - Big data governance and data-asset value
 - Data quality assessment, error detection, repair, and cleaning systems
-- High-quality data construction for machine learning
-- Industrial IoT time-series data governance and analytics
+- AI-Ready Data
+- Data Management for Time Series Foundation Models
 
 ## Selected Recent Publications
 
